@@ -21,6 +21,15 @@ const projects = [
     status: 'In Progress',
   },
   {
+    name: 'Seia UI',
+    link: 'https://www.figma.com/community/file/1709622709210532372',
+    alt: 'Seia UI component library',
+    type: 'Design Systems • UI Design • Component Design',
+    year: '2026',
+    tools: 'Figma • Auto Layout • Components • Design Tokens',
+    status: 'In Progress',
+  },
+  {
     name: 'ByteMe',
     link: 'https://breeze-sn.github.io/ByteMe/',
     img: ByteMeImg,
