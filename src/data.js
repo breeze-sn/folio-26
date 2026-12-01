@@ -1,10 +1,13 @@
 // projects data (canonical source for project lists)
 import ByteMeImg from "./assets/images/ByteMe.svg";
-import RiftImg from "./assets/images/Rift.svg";
+// Temporarily hidden — uncomment this import and the project entry below to restore.
+// import RiftImg from "./assets/images/Rift.svg";
 import GDGImg from "./assets/images/GDG.svg";
 import QuickAirImg from "./assets/images/Quick Air.svg";
-import BallBackImg from "./assets/images/BallBack.svg";
-import OXOImg from "./assets/images/OXO.svg";
+// Temporarily hidden — uncomment this import and the project entry below to restore.
+// import BallBackImg from "./assets/images/BallBack.svg";
+// Temporarily hidden — uncomment this import and the project entry below to restore.
+// import OXOImg from "./assets/images/OXO.svg";
 
 const projects = [
   {
@@ -26,6 +29,9 @@ const projects = [
     year: '2026',
     tools: 'HTML • CSS • JavaScript • Figma',
   },
+  /*
+   * Temporarily hidden: RIFT Design
+   * Restore by uncommenting this project entry and its image import above.
   {
     name: 'RIFT Design',
     link: 'https://www.revarift.tech',
@@ -35,6 +41,7 @@ const projects = [
     year: '2026',
     tools: 'Figma • Illustrator • Photoshop',
   },
+  */
   {
     name: 'GDG Community Design & Identity',
     link: 'https://www.behance.net/gallery/238530857/GDGoC-REVA-University-Community-Design-Identity',
@@ -53,6 +60,9 @@ const projects = [
     year: '2025',
     tools: 'Figma • Photoshop',
   },
+  /*
+   * Temporarily hidden: BallBack
+   * Restore by uncommenting this project entry and its image import above.
   {
     name: 'Ballback',
     link: 'https://github.com/breeze-sn/Ballback',
@@ -62,6 +72,10 @@ const projects = [
     year: '2025',
     tools: 'Unity • C# • Figma • Adobe Illustrator',
   },
+  */
+  /*
+   * Temporarily hidden: OXO
+   * Restore by uncommenting this project entry and its image import above.
   {
     name: 'OXO',
     link: 'https://oxo.figma.site',
@@ -71,6 +85,7 @@ const projects = [
     year: '2025',
     tools: 'Figma Make',
   },
+  */
 ];
 
 export default projects;
