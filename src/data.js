@@ -22,6 +22,7 @@ const projects = [
   },
   {
     name: 'Seia UI',
+    visual: 'seia',
     link: 'https://www.figma.com/community/file/1709622709210532372',
     alt: 'Seia UI component library',
     type: 'Design Systems • UI Design • Component Design',
