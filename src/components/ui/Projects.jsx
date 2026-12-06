@@ -93,6 +93,8 @@ export default function Projects({ name, img, alt, type, link, year, tools, visu
       >
         {visual === "atria" ? (
           <AtriaThumbnail />
+        ) : visual === "seia" ? (
+          <SeiaThumbnail />
         ) : (
           <img
             className="w-full duration-700 ease-in-out group-hover:scale-105"
