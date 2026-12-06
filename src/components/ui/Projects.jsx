@@ -1,3 +1,5 @@
+import SeiaThumbnail from "./SeiaThumbnail";
+
 function AtriaThumbnail() {
   return (
     <svg
